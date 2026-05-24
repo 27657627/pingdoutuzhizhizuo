@@ -1,0 +1,231 @@
+2026-05-03 13:40:56 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x0000029F040CD670> | {'src': 'block_executor', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-03 13:40:56 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'TypedEventBus'}
+2026-05-03 13:40:56 | INFO | New task created | {'src': 'taskmgr', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-03 13:40:56 | INFO | Added single message: +3625 tokens, total: 3625, id: jMz59-B5IPU | {'src': 'context_manager', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-24 15:49:05 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x000001A058FED220> | {'src': 'block_executor', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-24 15:49:05 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'TypedEventBus'}
+2026-05-24 15:49:05 | INFO | New task created | {'src': 'taskmgr', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-24 15:49:05 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x000001A058FFCD70> | {'src': 'block_executor', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-24 15:49:05 | INFO | Registered runtime for python: <aipyapp.aipy.runtime.CliPythonRuntime object at 0x000001A058FFCD70> | {'src': 'block_executor', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-24 15:49:05 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'TypedEventBus'}
+2026-05-24 15:49:05 | INFO | Registered 28 events for StdioDisplayPlugin | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'TypedEventBus'}
+2026-05-24 15:49:05 | INFO | Added single message: +3566 tokens, total: 3566, id: HnsUyHhIHpg | {'src': 'context_manager', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-24 15:49:05 | INFO | Added single message: +3566 tokens, total: 3566, id: HnsUyHhIHpg | {'src': 'context_manager', 'task_id': 'CafjLgV8VNZVm7xLLw6cF'}
+2026-05-24 15:49:05 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 15:49:05 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 15:49:05 | INFO | Context compressed: 1->1 messages, 3566->3566 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:49:05 | INFO | Context compressed: 1->1 messages, 3566->3566 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:51:42 | INFO | Updated context tokens from LLM usage: 13934 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:51:42 | INFO | Updated context tokens from LLM usage: 13934 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:51:42 | INFO | Added 4 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:51:42 | INFO | Added 4 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:33 | INFO | Updated context tokens from LLM usage: 19043 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:33 | INFO | Updated context tokens from LLM usage: 19043 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:33 | INFO | Added 2 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:33 | INFO | Added 2 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:33 | INFO | Exec: <CodeBlock name=install_deps, version=1, lang=python, path=blocks/install_deps.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:33 | INFO | Exec: <CodeBlock name=install_deps, version=1, lang=python, path=blocks/install_deps.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:33 | INFO | Registered executor for python: <PythonExecutor> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:33 | INFO | Registered executor for python: <PythonExecutor> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:33 | ERROR | Error in code block install_deps: Command '['C:\\Users\\Administrator\\AppData\\Roaming\\aipy-pro\\venv\\Scripts\\python.exe', '-m', 'pip', 'install', 'flask', 'pillow', 'numpy']' returned non-zero exit status 1. | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:53:33 | ERROR | Error in code block install_deps: Command '['C:\\Users\\Administrator\\AppData\\Roaming\\aipy-pro\\venv\\Scripts\\python.exe', '-m', 'pip', 'install', 'flask', 'pillow', 'numpy']' returned non-zero exit status 1. | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:53:39 | INFO | Updated context tokens from LLM usage: 19624 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:39 | INFO | Updated context tokens from LLM usage: 19624 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:39 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:39 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:39 | INFO | Exec: <CodeBlock name=install_deps_v2, version=1, lang=python, path=blocks/install_deps_v2.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:39 | INFO | Exec: <CodeBlock name=install_deps_v2, version=1, lang=python, path=blocks/install_deps_v2.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:40 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'install_deps_v2'}
+2026-05-24 15:53:40 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'install_deps_v2'}
+2026-05-24 15:53:48 | INFO | Updated context tokens from LLM usage: 20268 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:48 | INFO | Updated context tokens from LLM usage: 20268 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:48 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:48 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:48 | INFO | Exec: <CodeBlock name=test_app, version=1, lang=python, path=blocks/test_app.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:48 | INFO | Exec: <CodeBlock name=test_app, version=1, lang=python, path=blocks/test_app.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:48 | ERROR | Error in code block test_app: No module named 'app' | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:53:48 | ERROR | Error in code block test_app: No module named 'app' | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:53:59 | INFO | Updated context tokens from LLM usage: 21371 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:59 | INFO | Updated context tokens from LLM usage: 21371 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:53:59 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:59 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:53:59 | INFO | Exec: <CodeBlock name=test_app_fixed, version=1, lang=python, path=blocks/test_app_fixed.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:59 | INFO | Exec: <CodeBlock name=test_app_fixed, version=1, lang=python, path=blocks/test_app_fixed.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:53:59 | ERROR | Error in code block test_app_fixed: name '__file__' is not defined | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:53:59 | ERROR | Error in code block test_app_fixed: name '__file__' is not defined | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:54:14 | INFO | Updated context tokens from LLM usage: 22590 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:54:14 | INFO | Updated context tokens from LLM usage: 22590 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:54:14 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:54:14 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:54:14 | INFO | Exec: <CodeBlock name=test_app_v3, version=1, lang=python, path=blocks/test_app_v3.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:54:14 | INFO | Exec: <CodeBlock name=test_app_v3, version=1, lang=python, path=blocks/test_app_v3.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:54:14 | ERROR | Error in code block test_app_v3: No module named 'app' | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:54:14 | ERROR | Error in code block test_app_v3: No module named 'app' | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 15:54:14 | INFO | Context compressed: 13->13 messages, 22590->22590 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:54:14 | INFO | Context compressed: 13->13 messages, 22590->22590 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:55:08 | INFO | Updated context tokens from LLM usage: 25673 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:55:08 | INFO | Updated context tokens from LLM usage: 25673 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 15:55:08 | INFO | Update block todo version to 2 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:55:08 | INFO | Update block todo version to 2 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:55:08 | INFO | Added 2 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:55:08 | INFO | Added 2 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 15:55:08 | INFO | Exec: <CodeBlock name=verify_and_test, version=1, lang=python, path=blocks/verify_and_test.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:55:08 | INFO | Exec: <CodeBlock name=verify_and_test, version=1, lang=python, path=blocks/verify_and_test.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 15:55:08 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'verify_and_test'}
+2026-05-24 15:55:08 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'verify_and_test'}
+2026-05-24 15:55:51 | ERROR | LLM request error | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'Step', 'error': '模型服务返回异常响应'}
+2026-05-24 15:55:51 | ERROR | LLM request error | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'Step', 'error': '模型服务返回异常响应'}
+2026-05-24 15:55:51 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 15:55:51 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 15:55:51 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 15:55:51 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 15:55:51 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 7}
+2026-05-24 15:55:51 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 7}
+2026-05-24 16:00:38 | INFO | Step has 7 rounds, implementing smart compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Step has 7 rounds, implementing smart compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Preserving Round 0: SUCCESS: 1/1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Preserving Round 0: SUCCESS: 1/1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 1: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 1: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Preserving Round 2: SUCCESS: 1/1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Preserving Round 2: SUCCESS: 1/1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 3: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 3: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 4: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 4: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 5: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 5: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 6: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean Round 6: TOOL_FAILED: 1 tools | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean 10 messages from deletable rounds | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Will clean 10 messages from deletable rounds | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Executing Smart compact with 10 message IDs | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Executing Smart compact with 10 message IDs | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Deleted 9 messages by ID, saved 7690 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:00:38 | INFO | Deleted 9 messages by ID, saved 7690 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:00:38 | INFO | delete_messages_by_ids returned: (9, 7690) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | delete_messages_by_ids returned: (9, 7690) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Compact completed: 9 messages deleted | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Compact completed: 9 messages deleted | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Messages: 15 -> 6 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Messages: 15 -> 6 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Tokens: 25673 -> 10196 (saved: 15477) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Tokens: 25673 -> 10196 (saved: 15477) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Execution records preserved: 7 rounds kept | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Execution records preserved: 7 rounds kept | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:00:38 | INFO | Step compact result: (9, 6, 15477, 10196) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:00:38 | INFO | Step compact result: (9, 6, 15477, 10196) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:00:38 | INFO | Step compact completed: 9 messages cleaned | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:00:38 | INFO | Step compact completed: 9 messages cleaned | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:00:38 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:00:38 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:00:38 | INFO | Context compressed: 6->6 messages, 10196->10196 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:00:38 | INFO | Context compressed: 6->6 messages, 10196->10196 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:01:07 | INFO | Updated context tokens from LLM usage: 15683 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:01:07 | INFO | Updated context tokens from LLM usage: 15683 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:01:07 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:01:07 | INFO | Added 1 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:01:07 | INFO | Exec: <CodeBlock name=app, version=2, lang=python, path=blocks/app.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:01:07 | INFO | Exec: <CodeBlock name=app, version=2, lang=python, path=blocks/app.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:01:08 | ERROR | Error in code block app: 2 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 16:01:08 | ERROR | Error in code block app: 2 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'PythonExecutor'}
+2026-05-24 16:01:08 | INFO | Added single message: +2508 tokens, total: 18191, id: QO8ZlvKJOBQ | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:01:08 | INFO | Added single message: +2508 tokens, total: 18191, id: QO8ZlvKJOBQ | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:01:08 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:01:08 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:01:08 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:01:08 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:01:08 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:01:08 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:10:43 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:10:43 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:10:43 | INFO | Step compact result: (0, 9, 0, 18191) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:10:43 | INFO | Step compact result: (0, 9, 0, 18191) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:10:43 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:10:43 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:10:43 | INFO | Context compressed: 9->9 messages, 18191->18191 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:10:43 | INFO | Context compressed: 9->9 messages, 18191->18191 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:13:53 | INFO | Updated context tokens from LLM usage: 29576 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:13:53 | INFO | Updated context tokens from LLM usage: 29576 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:13:53 | INFO | Added 6 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:13:53 | INFO | Added 6 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:13:53 | INFO | Added single message: +50 tokens, total: 29626, id: qMqUfwLEgwU | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:13:53 | INFO | Added single message: +50 tokens, total: 29626, id: qMqUfwLEgwU | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:13:53 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:13:53 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:13:53 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:13:53 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:13:53 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:13:53 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:27:25 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:27:25 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:27:25 | INFO | Step compact result: (0, 12, 0, 29626) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:27:25 | INFO | Step compact result: (0, 12, 0, 29626) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:27:25 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:27:25 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:27:25 | INFO | Context compressed: 12->12 messages, 29626->29626 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:27:25 | INFO | Context compressed: 12->12 messages, 29626->29626 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:27:53 | INFO | Updated context tokens from LLM usage: 32084 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:27:53 | INFO | Updated context tokens from LLM usage: 32084 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:27:53 | INFO | Added 2 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:27:53 | INFO | Added 2 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:27:53 | INFO | Added single message: +315 tokens, total: 32399, id: 3DZ4JzvLcXA | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:27:53 | INFO | Added single message: +315 tokens, total: 32399, id: 3DZ4JzvLcXA | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:27:53 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:27:53 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:27:53 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:27:53 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:27:53 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:27:53 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:44:43 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:44:43 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:44:43 | INFO | Step compact result: (0, 15, 0, 32399) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:44:43 | INFO | Step compact result: (0, 15, 0, 32399) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:44:43 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:44:43 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:44:43 | INFO | Context compressed: 15->15 messages, 32399->32399 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:44:43 | INFO | Context compressed: 15->15 messages, 32399->32399 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:45:55 | INFO | Updated context tokens from LLM usage: 32055 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:45:55 | INFO | Updated context tokens from LLM usage: 32055 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:45:55 | INFO | Added 3 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:45:55 | INFO | Added 3 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:45:55 | INFO | Exec: <CodeBlock name=test_api, version=1, lang=python, path=blocks/test_api.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:45:55 | INFO | Exec: <CodeBlock name=test_api, version=1, lang=python, path=blocks/test_api.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:45:58 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'test_api'}
+2026-05-24 16:45:58 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'test_api'}
+2026-05-24 16:45:58 | INFO | Added single message: +527 tokens, total: 32582, id: kewpDw-SyDQ | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:45:58 | INFO | Added single message: +527 tokens, total: 32582, id: kewpDw-SyDQ | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:45:58 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:45:58 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:45:58 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:45:58 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:45:58 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:45:58 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:52:04 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:52:04 | INFO | No enough rounds found in step, skipping compact | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'StepCleaner'}
+2026-05-24 16:52:04 | INFO | Step compact result: (0, 18, 0, 32582) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:52:04 | INFO | Step compact result: (0, 18, 0, 32582) | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:52:04 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:52:04 | INFO | Start task with features: ['aipy_call', 'exec_code'] | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:52:04 | INFO | Context compressed: 18->18 messages, 32582->32582 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:52:04 | INFO | Context compressed: 18->18 messages, 32582->32582 tokens | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:52:41 | INFO | Updated context tokens from LLM usage: 40185 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:52:41 | INFO | Updated context tokens from LLM usage: 40185 | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:52:41 | INFO | Added 4 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:52:41 | INFO | Added 4 blocks | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'CodeBlocks'}
+2026-05-24 16:52:41 | INFO | Exec: <CodeBlock name=check_vercel_version, version=1, lang=python, path=blocks/check_vercel_version.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:52:41 | INFO | Exec: <CodeBlock name=check_vercel_version, version=1, lang=python, path=blocks/check_vercel_version.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:52:41 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'check_vercel_version'}
+2026-05-24 16:52:41 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'check_vercel_version'}
+2026-05-24 16:52:41 | INFO | Exec: <CodeBlock name=cleanup_vercel, version=1, lang=python, path=blocks/cleanup_vercel.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:52:41 | INFO | Exec: <CodeBlock name=cleanup_vercel, version=1, lang=python, path=blocks/cleanup_vercel.py> | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'block_executor'}
+2026-05-24 16:52:41 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'cleanup_vercel'}
+2026-05-24 16:52:41 | INFO | Add module | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'BlockImporter', 'name': 'cleanup_vercel'}
+2026-05-24 16:52:41 | INFO | Added single message: +703 tokens, total: 40888, id: ezi3uqDe3NI | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:52:41 | INFO | Added single message: +703 tokens, total: 40888, id: ezi3uqDe3NI | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'context_manager'}
+2026-05-24 16:52:41 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:52:41 | INFO | Saved task state to file | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'path': 'C:\\Users\\Administrator\\aipywork\\CafjLgV8VNZVm7xLLw6cF\\task.json'}
+2026-05-24 16:52:41 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:52:41 | INFO | Task auto saved | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task'}
+2026-05-24 16:52:41 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}
+2026-05-24 16:52:41 | INFO | Step done | {'task_id': 'CafjLgV8VNZVm7xLLw6cF', 'src': 'task', 'rounds': 1}

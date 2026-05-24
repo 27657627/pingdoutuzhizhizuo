@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>拼豆图纸生成器 | Perler Pattern Generator</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 30px 0;
+            background: white;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        header h1 {
+            font-size: 2.2em;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        header p { color: #666; font-size: 1.1em; }
+        
+        .main-grid {
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 20px;
+        }
+        .panel {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        .panel h2 {
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            color: #444;
+            border-left: 4px solid #667eea;
+            padding-left: 12px;
+        }
+        
+        .upload-area {
+            border: 2px dashed #ccc;
+            border-radius: 12px;
+            padding: 40px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: #fafafa;
+            margin-bottom: 20px;
+        }
+        .upload-area:hover, .upload-area.dragover {
+            border-color: #667eea;
+            background: #f0f4ff;
+        }
+        .upload-area input { display: none; }
+        .upload-icon { font-size: 3em; margin-bottom: 10px; }
+        
+        .controls { margin-bottom: 20px; }
+        .control-group {
+            margin-bottom: 15px;
+        }
+        .control-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #555;
+        }
+        .control-group input[type="range"] {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: #ddd;
+            outline: none;
+        }
+        .control-group .value-display {
+            text-align: right;
+            font-size: 0.9em;
+            color: #667eea;
+            font-weight: bold;
+        }
+        
+        .btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-bottom: 10px;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(102,126,234,0.4); }
+        .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+        .btn-secondary {
+            background: #f0f0f0;
+            color: #333;
+        }
+        .btn-secondary:hover { background: #e0e0e0; }
+        
+        .preview-area {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        #patternCanvas {
+            max-width: 100%;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 10px;
+            max-height: 400px;
+            overflow-y: auto;
+            padding-right: 10px;
+        }
+        .stat-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #e9ecef;
+        }
+        .color-dot {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            margin: 0 auto 8px;
+            border: 2px solid white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .stat-id { font-weight: bold; font-size: 0.9em; color: #333; }
+        .stat-name { font-size: 0.8em; color: #666; margin: 2px 0; }
+        .stat-count { font-size: 1.1em; font-weight: bold; color: #667eea; }
+        
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 40px;
+        }
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        
+        .export-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .export-buttons .btn { flex: 1; }
+        
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #333;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.3s;
+            z-index: 1000;
+        }
+        .toast.show { transform: translateY(0); opacity: 1; }
+        
+        .preview-img {
+            max-width: 100%;
+            max-height: 200px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            display: none;
+        }
+        
+        @media (max-width: 900px) {
+            .main-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 拼豆图纸生成器</h1>
+            <p>上传图片 → 自动生成拼豆网格图 → 查看颜色编号与用量统计</p>
+            <p style="font-size:0.85em;color:#999;margin-top:8px;">⚡ 纯前端处理，图片不上传服务器，保护隐私</p>
+        </header>
+        
+        <div class="main-grid">
+            <div class="panel">
+                <h2>⚙️ 控制面板</h2>
+                
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📤</div>
+                    <p>点击或拖拽上传图片</p>
+                    <p style="font-size:0.85em;color:#999;margin-top:5px;">支持 JPG/PNG/WebP</p>
+                    <input type="file" id="fileInput" accept="image/*">
+                </div>
+                
+                <img id="previewImg" class="preview-img" alt="预览">
+                
+                <div class="controls">
+                    <div class="control-group">
+                        <label>网格宽度：<span id="widthVal">50</span> 格</label>
+                        <input type="range" id="widthRange" min="10" max="100" value="50">
+                    </div>
+                    <div class="control-group">
+                        <label>网格高度：<span id="heightVal">50</span> 格</label>
+                        <input type="range" id="heightRange" min="10" max="100" value="50">
+                    </div>
+                </div>
+                
+                <button class="btn btn-primary" id="generateBtn" disabled>🚀 生成拼豆图纸</button>
+                
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p>正在处理图片...</p>
+                </div>
+            </div>
+            
+            <div class="panel">
+                <h2>🖼️ 图纸预览</h2>
+                <div class="preview-area">
+                    <canvas id="patternCanvas" width="600" height="600"></canvas>
+                </div>
+                
+                <h2 style="margin-top:20px;">📊 颜色统计</h2>
+                <div class="stats-grid" id="statsGrid">
+                    <p style="color:#999;grid-column:1/-1;text-align:center;padding:40px 0;">
+                        生成图纸后将显示颜色用量统计
+                    </p>
+                </div>
+                
+                <div class="export-buttons" id="exportBtns" style="display:none;">
+                    <button class="btn btn-secondary" onclick="downloadPNG()">📥 下载图纸 PNG</button>
+                    <button class="btn btn-secondary" onclick="downloadCSV()">📥 下载统计 CSV</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="toast" id="toast"></div>
+    
+    <script>
+        // ========== 标准拼豆色卡（内置，无需服务器） ==========
+        const BEAD_COLORS = [
+            {id: "H01", name: "白色", rgb: [255, 255, 255]},
+            {id: "H02", name: "黑色", rgb: [0, 0, 0]},
+            {id: "H03", name: "红色", rgb: [220, 20, 20]},
+            {id: "H04", name: "深红", rgb: [160, 0, 0]},
+            {id: "H05", name: "橙色", rgb: [255, 140, 0]},
+            {id: "H06", name: "黄色", rgb: [255, 220, 0]},
+            {id: "H07", name: "浅黄", rgb: [255, 255, 150]},
+            {id: "H08", name: "绿色", rgb: [0, 180, 60]},
+            {id: "H09", name: "深绿", rgb: [0, 100, 40]},
+            {id: "H10", name: "浅绿", rgb: [150, 220, 150]},
+            {id: "H11", name: "蓝色", rgb: [0, 80, 200]},
+            {id: "H12", name: "深蓝", rgb: [0, 0, 140]},
+            {id: "H13", name: "浅蓝", rgb: [100, 180, 255]},
+            {id: "H14", name: "紫色", rgb: [140, 0, 180]},
+            {id: "H15", name: "浅紫", rgb: [200, 150, 230]},
+            {id: "H16", name: "粉色", rgb: [255, 120, 180]},
+            {id: "H17", name: "浅粉", rgb: [255, 200, 220]},
+            {id: "H18", name: "棕色", rgb: [140, 80, 40]},
+            {id: "H19", name: "浅棕", rgb: [200, 150, 100]},
+            {id: "H20", name: "米色", rgb: [240, 220, 190]},
+            {id: "H21", name: "灰色", rgb: [150, 150, 150]},
+            {id: "H22", name: "深灰", rgb: [80, 80, 80]},
+            {id: "H23", name: "浅灰", rgb: [200, 200, 200]},
+            {id: "H24", name: "肤色", rgb: [255, 210, 180]},
+            {id: "H25", name: "深肤", rgb: [210, 160, 120]},
+            {id: "H26", name: "青色", rgb: [0, 200, 200]},
+            {id: "H27", name: "薄荷绿", rgb: [150, 255, 200]},
+            {id: "H28", name: "薰衣草", rgb: [180, 160, 220]},
+            {id: "H29", name: "珊瑚红", rgb: [255, 100, 100]},
+            {id: "H30", name: "金色", rgb: [220, 180, 50]},
+            {id: "H31", name: "银色", rgb: [190, 190, 200]},
+            {id: "H32", name: "透明", rgb: [245, 245, 250]},
+            {id: "H33", name: "荧光黄", rgb: [230, 255, 0]},
+            {id: "H34", name: "荧光粉", rgb: [255, 0, 150]},
+            {id: "H35", name: "荧光绿", rgb: [0, 255, 100]},
+            {id: "H36", name: "荧光橙", rgb: [255, 120, 0]},
+            {id: "H37", name: "海军蓝", rgb: [20, 40, 100]},
+            {id: "H38", name: "橄榄绿", rgb: [120, 140, 60]},
+            {id: "H39", name: "砖红", rgb: [180, 60, 40]},
+            {id: "H40", name: "奶油白", rgb: [255, 245, 230]}
+        ];
+        
+        // 构建颜色映射
+        const colorMap = {};
+        BEAD_COLORS.forEach(c => {
+            colorMap[c.id] = { rgb: c.rgb, name: c.name };
+        });
+        
+        // ========== 颜色匹配算法 ==========
+        function findClosestColor(targetRgb) {
+            let minDist = Infinity;
+            let closest = BEAD_COLORS[0];
+            
+            for (const color of BEAD_COLORS) {
+                const dr = targetRgb[0] - color.rgb[0];
+                const dg = targetRgb[1] - color.rgb[1];
+                const db = targetRgb[2] - color.rgb[2];
+                const dist = dr * dr + dg * dg + db * db;
+                
+                if (dist < minDist) {
+                    minDist = dist;
+                    closest = color;
+                }
+            }
+            return closest;
+        }
+        
+        // ========== 图片处理 ==========
+        function processImage(imageData, gridWidth, gridHeight) {
+            const img = new Image();
+            img.src = imageData;
+            
+            return new Promise((resolve, reject) => {
+                img.onload = function() {
+                    // 创建 Canvas 处理图片
+                    const canvas = document.createElement('canvas');
+                    const ctx = canvas.getContext('2d');
+                    
+                    // 保持比例缩放
+                    const ratio = Math.min(gridWidth / img.width, gridHeight / img.height);
+                    const newW = Math.floor(img.width * ratio);
+                    const newH = Math.floor(img.height * ratio);
+                    
+                    canvas.width = gridWidth;
+                    canvas.height = gridHeight;
+                    
+                    // 白色背景
+                    ctx.fillStyle = '#FFFFFF';
+                    ctx.fillRect(0, 0, gridWidth, gridHeight);
+                    
+                    // 居中绘制缩略图
+                    const offsetX = Math.floor((gridWidth - newW) / 2);
+                    const offsetY = Math.floor((gridHeight - newH) / 2);
+                    ctx.drawImage(img, offsetX, offsetY, newW, newH);
+                    
+                    // 获取像素数据
+                    const imageData = ctx.getImageData(0, 0, gridWidth, gridHeight);
+                    const pixels = imageData.data;
+                    
+                    // 颜色量化
+                    const grid = [];
+                    const colorCounts = {};
+                    
+                    for (let y = 0; y < gridHeight; y++) {
+                        const row = [];
+                        for (let x = 0; x < gridWidth; x++) {
+                            const idx = (y * gridWidth + x) * 4;
+                            const pixel = [pixels[idx], pixels[idx + 1], pixels[idx + 2]];
+                            const matched = findClosestColor(pixel);
+                            row.push(matched.id);
+                            
+                            if (!colorCounts[matched.id]) {
+                                colorCounts[matched.id] = {
+                                    name: matched.name,
+                                    rgb: matched.rgb,
+                                    count: 0
+                                };
+                            }
+                            colorCounts[matched.id].count++;
+                        }
+                        grid.push(row);
+                    }
+                    
+                    // 按数量排序
+                    const sortedColors = Object.entries(colorCounts)
+                        .sort((a, b) => b[1].count - a[1].count);
+                    
+                    resolve({
+                        grid: grid,
+                        colors: sortedColors,
+                        totalBeads: gridWidth * gridHeight,
+                        width: gridWidth,
+                        height: gridHeight
+                    });
+                };
+                
+                img.onerror = function() {
+                    reject(new Error('图片加载失败'));
+                };
+            });
+        }
+        
+        // ========== UI 控制 ==========
+        let currentGrid = null;
+        let currentColors = null;
+        let uploadedFileData = null;
+        
+        const uploadArea = document.getElementById('uploadArea');
+        const fileInput = document.getElementById('fileInput');
+        const previewImg = document.getElementById('previewImg');
+        const generateBtn = document.getElementById('generateBtn');
+        const loading = document.getElementById('loading');
+        const canvas = document.getElementById('patternCanvas');
+        const ctx = canvas.getContext('2d');
+        const statsGrid = document.getElementById('statsGrid');
+        const exportBtns = document.getElementById('exportBtns');
+        
+        // 拖拽上传
+        uploadArea.addEventListener('click', () => fileInput.click());
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.classList.add('dragover');
+        });
+        uploadArea.addEventListener('dragleave', () => uploadArea.classList.remove('dragover'));
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.classList.remove('dragover');
+            if (e.dataTransfer.files.length) handleFile(e.dataTransfer.files[0]);
+        });
+        fileInput.addEventListener('change', (e) => {
+            if (e.target.files.length) handleFile(e.target.files[0]);
+        });
+        
+        function handleFile(file) {
+            if (!file.type.startsWith('image/')) {
+                showToast('请上传图片文件');
+                return;
+            }
+            
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                uploadedFileData = e.target.result;
+                previewImg.src = e.target.result;
+                previewImg.style.display = 'block';
+                generateBtn.disabled = false;
+                showToast('✅ 图片已加载，点击生成图纸');
+            };
+            reader.readAsDataURL(file);
+        }
+        
+        // 滑块控制
+        document.getElementById('widthRange').addEventListener('input', (e) => {
+            document.getElementById('widthVal').textContent = e.target.value;
+        });
+        document.getElementById('heightRange').addEventListener('input', (e) => {
+            document.getElementById('heightVal').textContent = e.target.value;
+        });
+        
+        // 生成图纸
+        generateBtn.addEventListener('click', async () => {
+            if (!uploadedFileData) return;
+            
+            loading.style.display = 'block';
+            generateBtn.disabled = true;
+            
+            const width = parseInt(document.getElementById('widthRange').value);
+            const height = parseInt(document.getElementById('heightRange').value);
+            
+            try {
+                const result = await processImage(uploadedFileData, width, height);
+                
+                currentGrid = result.grid;
+                currentColors = result.colors;
+                
+                drawPattern(result.grid);
+                renderStats(result.colors, result.totalBeads);
+                exportBtns.style.display = 'flex';
+                showToast('✅ 图纸生成成功！共 ' + result.totalBeads + ' 颗豆子');
+            } catch (err) {
+                showToast('❌ 处理失败：' + err.message);
+                console.error(err);
+            } finally {
+                loading.style.display = 'none';
+                generateBtn.disabled = false;
+            }
+        });
+        
+        function drawPattern(grid) {
+            const height = grid.length;
+            const width = grid[0].length;
+            const cellSize = Math.min(600 / width, 600 / height);
+            
+            canvas.width = width * cellSize;
+            canvas.height = height * cellSize;
+            
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            for (let y = 0; y < height; y++) {
+                for (let x = 0; x < width; x++) {
+                    const colorId = grid[y][x];
+                    const colorInfo = colorMap[colorId];
+                    const rgb = colorInfo ? colorInfo.rgb : [255, 255, 255];
+                    
+                    ctx.fillStyle = `rgb(${rgb[0]},${rgb[1]},${rgb[2]})`;
+                    ctx.fillRect(x * cellSize, y * cellSize, cellSize, cellSize);
+                    
+                    // 网格线
+                    ctx.strokeStyle = '#ddd';
+                    ctx.lineWidth = 0.5;
+                    ctx.strokeRect(x * cellSize, y * cellSize, cellSize, cellSize);
+                }
+            }
+        }
+        
+        function renderStats(colors, total) {
+            statsGrid.innerHTML = '';
+            colors.forEach(([id, info]) => {
+                const pct = ((info.count / total) * 100).toFixed(1);
+                const card = document.createElement('div');
+                card.className = 'stat-card';
+                card.innerHTML = `
+                    <div class="color-dot" style="background:rgb(${info.rgb.join(',')})"></div>
+                    <div class="stat-id">${id}</div>
+                    <div class="stat-name">${info.name}</div>
+                    <div class="stat-count">${info.count}颗</div>
+                    <div style="font-size:0.75em;color:#999;">${pct}%</div>
+                `;
+                statsGrid.appendChild(card);
+            });
+        }
+        
+        function downloadPNG() {
+            if (!currentGrid) return;
+            const link = document.createElement('a');
+            link.download = 'perler_pattern.png';
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+            showToast('✅ PNG 已下载');
+        }
+        
+        function downloadCSV() {
+            if (!currentColors) return;
+            
+            let csv = '颜色编号,颜色名称,RGB,数量,占比(%)\n';
+            const total = currentColors.reduce((sum, [_, info]) => sum + info.count, 0);
+            
+            currentColors.forEach(([id, info]) => {
+                const rgb = `RGB(${info.rgb[0]},${info.rgb[1]},${info.rgb[2]})`;
+                const pct = ((info.count / total) * 100).toFixed(1);
+                csv += `${id},${info.name},${rgb},${info.count},${pct}\n`;
+            });
+            
+            const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8;' });
+            const link = document.createElement('a');
+            link.download = 'color_stats.csv';
+            link.href = URL.createObjectURL(blob);
+            link.click();
+            showToast('✅ CSV 已下载');
+        }
+        
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 3000);
+        }
+    </script>
+</body>
+</html>
